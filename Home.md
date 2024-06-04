@@ -28,4 +28,9 @@
 * Фоновый FTP сервер
 * Необходимые для совместной работы всего перечисленного системные модули
 
-# [Состав 4ifir](https://github.com/Langegen/4IFIR/wiki/Build)
+***
+
+### **[Состав 4ifir](https://github.com/Langegen/4IFIR/wiki/Build)**
+ * Cистемные модули и Homebrew включенные в сборку
+
+
