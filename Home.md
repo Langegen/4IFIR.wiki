@@ -1,10 +1,8 @@
 # **4IFIR 2.3 Miracle by [Cooler3D](https://t.me/Cooler3D)**
 
-![](https://github.com/rashevskyv/4IFIR/blob/main/4mosphere.png)
+**4IFIR 2.3 Поддерживает HOS18+ и все ревизии консолей 🎉**
 
-## 4IFIR 2.3 Поддерживает HOS18+ и все ревизии консолей 🎉
-
-## ВНИМАНИЕ!: Кипы старых версий не поддерживаются в 4IFIR 2.3. Miracle
+**ВНИМАНИЕ!: Кипы старых версий не поддерживаются в 4IFIR 2.3. Miracle**
 
 Над инструкцией все еще ведется работа! Пулреквесты с исправлениями и дополнениями приветствуются. Пользователям Mac OS, в случае возникновения проблем - прочитать [гайд](https://gbatemp.net/threads/macos-fix-archive-attributes-for-switch-sd-card.545560/)
 
